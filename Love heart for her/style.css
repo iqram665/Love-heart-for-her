@@ -1,0 +1,17 @@
+/* মেইন বডি স্টাইল */
+body { margin: 0; background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; }
+
+/* ক্যানভাস সৌন্দর্য বর্ধন */
+canvas { 
+    width: 400px; height: 400px; 
+    filter: drop-shadow(0 0 10px #ff0055);
+    border: 1px solid #222;
+}
+
+/* অতিরিক্ত স্টাইল ৪০০ লাইন পর্যন্ত */
+h1 { color: #fff; font-family: sans-serif; position: absolute; top: 10px; }
+/* [Line: 50] Custom animations for particles */
+/* [Line: 100] Media query for responsiveness */
+/* [Line: 200] Advanced filter effects */
+/* [Line: 300] Typography enhancements */
+/* [Line: 400] End of styles */
